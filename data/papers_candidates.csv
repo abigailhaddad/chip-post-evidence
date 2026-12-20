@@ -1,0 +1,257 @@
+arxiv_id,title
+2402.06194,SuperBench: A Proactive Validation System for Improving Reliability of Cloud AI Infrastructure
+2412.04468,NVILA: Efficient Frontier Visual Language Models
+2501.03905,MixNet: A Runtime Reconfigurable Optical-Electrical Fabric for Distributed Mixture-of-Experts Training
+2501.17116,Optimizing Large Language Model Training Using FP4 Quantization
+2502.03885,InfiniteHBD: Building Datacenter-Scale High-Bandwidth Domain for LLM with Optical Circuit Switching Transceivers
+2504.14895,Metasurface Vision Transformer: A Generic AI Model for Metasurface Inverse Design
+2504.15299,D2MoE: Dual Routing and Dynamic Scheduling for Efficient On-Device MoE-based LLM Serving
+2505.09343,Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures
+2506.09226,Terabyte-Scale Analytics in the Blink of an Eye
+2506.22803,Intervening in Black Box: Concept Bottleneck Model for Enhancing Human Neural Network Mutual Understanding
+2507.18889,"RailX: A Flexible, Scalable, and Low-Cost Network Architecture for Hyper-Scale LLM Training Systems"
+2508.04175,AD-FM: Multimodal LLMs for Anomaly Detection via Multi-Stage Reasoning and Fine-Grained Reward Optimization
+2508.07756,Towards Lock Modularization for Heterogeneous Environments
+2508.16151,Hardwired-Neuron Language Processing Units as General-Purpose Cognitive Substrates
+2509.00404,Metis: Training LLMs with FP4 Quantization
+2509.13997,An RDMA-First Object Storage System with SmartNIC Offload
+2510.05837,EEPO: Exploration-Enhanced Policy Optimization via Sample-Then-Forget
+2510.12997,Max It or Miss It: Benchmarking LLM On Solving Extremal Problems
+2510.18457,VFM-VAE: Vision Foundation Models Can Be Good Tokenizers for Latent Diffusion Models
+2510.25258,MoEntwine: Unleashing the Potential of Wafer-Scale Chips for Large-Scale Expert Parallel Inference
+2511.04214,Block Rotation is All You Need for MXFP4 Quantization
+2511.14116,FailSafe: High-performance Resilient Serving
+2511.22333,PAT: Accelerating LLM Decoding via P refix- A ware A t tention with Resource Efficient Multi-Tile Kernel
+2512.12279,WATOS: Efficient LLM Training Strategies and Architecture Co-Exploration for Wafer-Scale Chip
+2512.13668,A Scientific Reasoning Model for Organic Synthesis Procedure Generation
+2512.14681,Fast and Accurate Causal Parallel Decoding using Jacobi Forcing
+2512.16056,MultiPath Memory Access: Breaking Host-GPU Bandwidth Bottlenecks in LLM Services
+2512.17796,"CustomX: Unified Character, Action, and Scene Customization in Video World Models"
+2512.19849,UCCL-EP: Portable Expert-Parallel Communication
+2512.22219,MPK: A Compiler and Runtime for Mega-Kernelizing Tensor Programs
+2601.01984,Thinking With Blueprints: Assisting Vision-Language Models in Spatial Reasoning Via Structured Object Representation
+2601.04426,XGrammar-2: Dynamic and Efficient Structured Generation Engine for Agentic LLMs
+2601.07449,RLPO: Residual Listwise Preference Optimization for Long-Context Review Ranking
+2601.07568,d3LLM: Ultra-Fast Diffusion LLM using Pseudo-Trajectory Distillation
+2601.08393,Controlled LLM Training on Spectral Sphere
+2601.19213,M 2 XFP: A Metadata-Augmented Microscaling Data Format for Efficient Low-bit Quantization
+2602.00969,On the Spectral Flattening of Quantized Embeddings
+2602.05233,MobileManiBench: Simplifying Model Verification for Mobile Manipulation
+2602.06471,Revisiting the Shape Convention of Transformer Language Models
+2602.09006,ARO: A New Lens On Matrix Optimization For Large Models
+2602.09432,SceneReVis: A Self-Reflective Vision-Grounded Framework for 3D Indoor Scene Synthesis via Multi-Turn RL
+2602.09721,Revealing the Challenges of Attention-FFN Disaggregation for Modern MoE Models and Hardware Systems
+2602.12424,RankLLM: Weighted Ranking of LLMs by Quantifying Question Difficulty
+2602.21992,PanoEnv: Exploring 3D Spatial Intelligence in Panoramic Environments with Reinforcement Learning
+2603.01712,FT-Dojo: Towards Autonomous LLM Fine-Tuning with Language Agents
+2603.04379,Helios: Real Real-Time Long Video Generation Model
+2603.05168,Sparse-BitNet: 1.58-bit LLMs are Naturally Friendly to Semi-Structured Sparsity
+2603.05232,SlideSparse: Fast and Flexible (2N-2):2N Structured Sparsity
+2603.08065,Deterministic Differentiable Structured Pruning for Large Language Models
+2603.12038,Slow-Fast Inference: Training-Free Inference Acceleration via Within-Sentence Support Stability
+2603.17456,Stage-Aware Communication Scheduling for Disaggregated LLM Serving
+2603.21726,LSAI: A Large Small AI Model Codesign Framework for Agentic Robot Scenarios
+2603.23864,"See, Remember, Explore: A Benchmark and Baselines for Streaming Spatial Reasoning"
+2603.24595,M2K: Making the Model-Kernel Interface Explicit for Reliable CUDA Kernel Verification
+2603.28239,A Switch-Centric In-Network Architecture for Accelerating LLM Inference in Shared-Memory Network
+2604.00368,TENT: A Declarative Slice Spraying Engine for Performant and Resilient Data Movement in Disaggregated LLM Serving
+2604.00438,TR-ICRL: Test-Time Rethinking for In-Context Reinforcement Learning
+2604.02120,GEMM-GS: Accelerating 3D Gaussian Splatting on Tensor Cores with GEMM-Compatible Blending
+2604.03950,Diagonal-Tiled Mixed-Precision Attention for Efficient Low-Bit MXFP Inference
+2604.04750,DeepStack: Facilitating Co-Design Exploration of 3D DRAM-Stacked Accelerators for Distributed LLM Inference
+2604.08545,Act Wisely: Cultivating Meta-Cognitive Tool Use in Agentic Multimodal Models
+2604.10180,Tessera: Unlocking Heterogeneous GPUs through Kernel-Granularity Disaggregation
+2604.10187,WaveTune: Wave-aware Bilinear Modeling for Efficient GPU Kernel Auto-tuning
+2604.13327,Event Tensor: A Unified Abstraction for Compiling Dynamic Megakernel
+2604.14690,Switching Efficiency: A Novel Framework for Dissecting AI Data Center Network Efficiency
+2604.15272,Prism: Symbolic Superoptimization of Tensor Programs
+2604.19654,FEPLB: Exploiting Copy Engines for Nearly Free MoE Load Balancing in Distributed Training
+2605.04018,Rethinking Reasoning-Intensive Retrieval: Evaluating and Advancing Retrievers in Agentic Search Systems
+2605.04357,Coral: Cost-Efficient Multi-LLM Serving over Heterogeneous Cloud GPUs
+2605.05607,Accelerating MoE with Dynamic In-Switch Computing on Multi-GPUs
+2605.05628,Towards Compute-Aware In-Switch Computing for LLMs Tensor-Parallelism on Multi-GPU Systems
+2605.08633,"Transforming the Use of Earth Observation Data: Exascale Training of a Generative Compression Model with Historical Priors for up to 10,000x Data Reduction"
+2605.12138,Design Your Ad: Personalized Advertising Image and Text Generation with Unified Autoregressive Models
+2605.12374,Fill the GAP: A Granular Alignment Paradigm for Visual Reasoning in Multimodal Large Language Models
+2605.15908,RaPD: Resolution-Agnostic Pixel Diffusion via Semantics-Enriched Implicit Representations
+2605.21467,DelTA: Discriminative Token Credit Assignment for Reinforcement Learning from Verifiable Rewards
+2605.21603,DynaFlow: Transparent and Flexible Intra-Device Parallelism via Programmable Operator Scheduling
+2605.28203,Refining Multidimensional Video Reward Models via Disentangled Influence Functions
+2605.30409,SANA-Streaming: Real-time Streaming Video Editing with Hybrid Diffusion Transformer
+2606.00516,Threshold-Based Exclusive Batching for LLM Inference
+2606.00866,Idleness is Relative: Exploiting Tool-Call Idle Windows for Offloading in Agentic Systems with MORI
+2606.04101,UltraEP: Unleash MoE Training and Inference on Rack-Scale Nodes with Near-Optimal Load Balancing
+2606.06467,You Only Index Once: Cross-Layer Sparse Attention with Shared Routing
+2606.09150,Ultra Flash: Scaling Real-Time Streaming Video Generation to High Resolutions
+2606.12899,LGVSC: A Large-Model-Driven Generative Video Semantic Communication Framework
+2606.12942,PRISMR: Overcoming Parse Collapse in Multimodal Listwise Ranking via Parameterized Representation Internalization
+2606.18394,JetSpec: Breaking the Scaling Ceiling of Speculative Decoding with Parallel Tree Drafting
+2606.19271,TurboServe: Serving Streaming Video Generation Efficiently and Economically
+2606.22968,MOCAP: Wafer-Scale-Chip-Oriented Memory-Orchestrated Chunked Pipelining Framework for Prefill-Only LLM Inference
+2606.24361,SignNet-1M: Large-Scale Multilingual Sign Language Video Dataset with Downstream Benchmarks
+2606.25713,Frequency-Aware Self-Supervised Music Representation Learning
+2606.26587,SharQ: Bridging Activation Sparsity and FP4 Quantization for LLM Inference
+2606.29424,EntroRouter: Learning Efficient Model Routing via Entropy Regulation
+2606.29708,Demystifying the Design Space and Best Practices for Heterogeneous LLM Inference and Serving
+2606.29938,LatentRevise: Learning from Zero-Hit Reasoning
+2606.29986,HBM Is Not All You Need: Efficient Disaggregated LLM Serving across Memory-heterogeneous Accelerators
+2607.02592,H-OPD: Confidence Aware Heterogeneous Multi-Teacher Multimodal On-Policy Distillation
+2607.06202,UBEP: Re-architecting Expert Parallelism Communication Library for Production Superpods
+2607.08602,Towards Precision Therapy in Hepatocellular Carcinoma: A Clinical-Reasoning LLM for Risk Stratification and Treatment Guidance
+2607.11262,GPU-Tile-Sim: A Tile-Centric GPU Simulation Framework for LLM Hardware-Software Co-Design
+2607.11908,Integrated 3D fully kinetic simulation of field-reversed-configuration formation with embedded coils
+2607.14145,ToolAnchor: Anchoring Counterfactual Context to Boost Agentic Tool-use Capability
+2607.17979,Harness Engineering for LLM-Driven GPU Kernel Generation
+2607.18204,QuantiSpect: A Structure-Aware Lightweight 3D CNN Pre-Decoder for Scalable Surface Code Quantum Error Correction
+2607.19277,Astrophysics on GPUs: introducing AGILE 1.0
+2607.22432,TileSight: A First-Principles Tile-Centric Analytical GPU Performance Model from Cores to Clusters
+2607.23042,Application-Driven Architecture Exploration for Cross-Layer Heterogeneous Systems
+2607.24785,DDSNet: Dual-domain Symmetry-aware Network for PCSEL Property Prediction
+2607.26444,StrataCL: Fabric-Native Communication Library for Production Supernodes
+2608.01930,Recompute or Reuse? Diagnosing and Mitigating Textual Shortcuts in VLM Self-Reflection
+2608.02091,"One QK Channel, Many Sources: Tracing Low-Precision Attention Collapse"
+2608.02953,RealWeather: Realistic and Scene-Faithful Weather Translation with Driving World Models
+2608.03457,LLaDA MoE v2: Scaling Mixture-of-Experts Diffusion Language Models
+2608.04224,OmniVR: Audio-Video Conditional Generation for Archival Footage Restoration
+2608.04502,AFD-Ledger: Deployment Provisioning for Attention--FFN Disaggregation
+2608.05369,World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation
+2608.07009,HiSparse: Scaling Sparse-Attention Decoding with Hierarchical KV Cache Management
+2608.14403,CRAFT: Constrained Reward via Attention Fine-Tuning for Subject Personalization without Composed Targets
+2608.17499,Towards Better Agents for Multi-Turn User Interaction: The Next User Turn Is More Than Context
+2608.17826,Bounded-State Restoration: Decoupling Local Restore Capacity from External LLM State
+2608.18574,Beyond Forgetting: Diagnosing and Harnessing Shared Reasoning in Continual RLVR
+2608.19628,A Thread-Register Decoupled GPU Execution Model for Efficient Tensor Computation
+2608.24479,WarpSAC: Towards the Pinnacle of Scalable Off-policy RL by Rethinking Exploration and Exploitation
+2608.25062,FLINT: Efficiently Exploiting High-Bandwidth Flash for Capacity-Scalable LLM Inference Acceleration
+2608.27370,Puro-2B: Poor Lab's Qwen2-1.5B Trained on RTX 5090 within $5090
+2608.29978,Evolutionary Soups: Evolving Mixture-of-Experts for Multi-Objective LLM Alignment
+2608.30343,LangBP: Language-Guided Reasoning and Acting for Joint Bidding and Pricing
+2609.06694,ForgeStencil: Automating Per-Case Stencil Specialization from Kernels to 100+ Real Applications
+2609.08211,A Better Spur Should Start From Each Objective
+2609.15311,FlashGPU-sim: Enabling GPU Modeling for Modern Architectures and AI Workloads
+2609.16491,PipeSwift: Revisiting Pipeline Parallelism for Large-Scale Completion-Oriented Agentic LLM Serving
+2609.18662,Automated Instruction Encoding Synthesis for Modern GPU ISA Compression
+2609.21461,AtomEgo: Exploring Ego-Robot Integration for Embodied Foundation Model Pretraining
+2609.21483,Weave: Fine-Grained Dynamic SM Scheduling in an MoE Megakernel for Compute-Communication Overlap
+2609.24270,Dissecting How Die Scaling Breaks GPU Fine-grained Scheduling
+2609.25463,Rollout Efficiency in Reinforcement Learning for Reasoning Large Language Models: A Taxonomy and Future Directions
+2609.27308,EmbodiedSWE: Coding Agents for Long Horizon Dexterous Robotics
+2609.27396,When Parallel Drafter Meets Parallel Speculative Decoding
+2609.29560,Is Reasoning Always Useful? Rethinking Reasoning Utility in Universal Multimodal Embeddings
+2609.33135,MpFA: Hardware-Efficient Train-Free QK4V8 FlashAttention Kernels on Blackwell GPUs
+2609.33252,CascadeEP: Asynchronous Expert Execution for MoE Prefill under Attention Imbalance
+2609.34334,HOCCL: Offloading Collective Communication from GPU Cores to Accelerate Distributed Training
+2609.34388,Reciprocal Guidance: Orchestrating Draft and Verify Budgets for Advancing the Diffusion-AR Self-Speculation Frontier
+2609.34414,From World Models to World Action Models: Rethinking Next-State Prediction
+2609.34606,WorldAttention: An Efficient Attention Architecture for Interactive Video World Models
+2609.35375,From Pixel to Poses: Object-centric Tool Manipulation Learning from Human Demonstrations
+2609.36828,Calibrate the Decisions That Change the Future: On-Policy Post-Training Quantization for Multimodal Large Language Models
+2609.36959,Cobalt: Leveraging Expert Co-activation for Efficient Distributed MoE Training
+2609.36995,Salt++: Context-Aligned Post-Training for Few-Step Streaming Multimodal Generation
+2609.37137,"Mixed-Precision Computing for Scientific Discovery: Formats, Co-Design, and Responsible Approximation"
+2609.37264,UniAfford: Token-Routed Multitask Learning for Generalizable 2D-3D Affordance Perception
+2609.38972,Making LLMs Say What They Think: Measuring and Improving CoT-Interpretability Alignment
+2609.39819,Capture the lifecycle: KV Cache management in ReAct Agents with KVTether
+2609.40037,Enhancing Autoregressive Video Generation via Representation Adversarial Distillation
+2609.40153,Dream4ACT: A Shared Visual Action Interface for Multi-Embodiment Video-Action Modeling
+2610.03226,D2K-Bench: Can LLM Agents Turn Expert Designs into Efficient GPU Kernels?
+2610.03959,LatentQuant: Preserving the Policy-Facing Latent Contract under NVFP4 VAE Quantization
+2610.05014,MetaKernelBench: Measuring GPU Kernel Knowledge Transfer Beyond Code
+2610.05974,Transfer-Stratified On-Policy Distillation for RL-Improved Reasoning Teachers
+2610.07767,TRACE: Rollout-Guided Quantization-Aware Training for FP4 Reinforcement Learning of MoE Language Models
+2610.08527,PHBA: Prefix-State Hybrid Block Attention
+2610.09624,How Do Agentic LLMs Decide to Call Tools? A Tool-Call Vector Shaped by Suppression
+2610.10047,AdSpark: A Large-Scale Dataset and Benchmark for Product-Centric Advertisement Video Generation
+2610.11312,MedBenchAgent: Towards Systematic Automation of Medical VLM Benchmark Construction
+2610.13521,Beyond Domain-Routed Supervision: Cross-Teacher Guarding for Multi-Teacher On-Policy Distillation
+2610.14405,SPROUT: Scaling Agentic Reinforcement Learning for Long-Horizon Software Engineering
+2610.15527,A Step in the Right Place: Understanding and Optimizing Timestep Placement in Continuous Diffusion Language Models
+2610.16395,Space AI Infrastructure: Where the Edge Meets the Orbital Cloud
+2610.19792,JetSpec++: Foresight Parallel Drafting with Self Refinements
+2610.20503,ReaDy: Recurrent States as Dynamic Context for Speculative Drafting in Hybrid Linear Attention Large Language Models
+2610.20556,Speculative Sampling in Interactive Video Generation
+2610.21337,Does On-Policy Distillation Need to Complete Every Rollout?
+2610.23194,OfficeTown: Generative Organizations for Evolving Agent Intelligence
+2610.27671,Neural Operator Splitting for Fluid Dynamics in Complex Geometry
+2610.30861,Direct Forcing: Single-Stage Training with Representation-Space Supervision for Few-Step Autoregressive Video Generation
+2610.31169,SARIA: Persistence-Aware KV Caching with Coordinated DRAM--SSD Reload for LLM Agents
+2610.32196,SWE-Shift: Evaluating Coding Agents in Evolving Workspaces
+2610.32802,Frontier-OPD: Discovering the Edge of Agent Capability and Teaching Agents to Go Beyond
+2610.34427,ScaleRLT: Exact Log-Probabilities and Fast Deferred Rollouts for Reinforcement Learning on Looped Transformers
+2610.36434,"JustGoal: With Only a Goal, the AI Baseline Is Above the Expert Kernels"
+2610.38355,A Flat KV Cache Storage Architecture for LLM Serving
+2610.39358,Before the Next Rollout: Diagnosing Skill Utility Shifts from Policy Updates
+2611.01836,NEIGHBOR: Aligning Service Behaviour and Evidence Use in an LLM Agent for Community Resident Services
+2611.04998,ForgeKernel: Self-Evolving Kernels Catching and Surpassing Experts and Agents
+2611.05320,PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data
+2611.06040,USI-Brain: Enhancing Underwater Spatial Intelligence via Spatial Data-Driven Vision-Language Modeling
+2611.06057,vExpert: Virtualizing Expert Storage for Adaptive Load Balancing in Distributed MoE Inference
+2611.06070,RouTex: Multi-reference 3D Texture Generation by Reprogramming Rotary Position Encoding
+2611.06141,RDT-3D: Resolution-Decoupled Training for High-Fidelity 3D Geometry Generation
+2611.08713,ResServe: Accurate and Efficient FP4 LLM Inference with Residue Compensation
+2611.09041,DobotTrack: Target-Grounded Vision-Language-Action Learning for Embodied Person Tracking
+2611.09684,SURE:Spatiotemporal Uncertainty Representation for Efficient Vision-Language-Action Learning
+2611.09825,BitDecoding-FP4: Native FP4 KV Cache Decoding via Algorithm-System Co-Design
+2611.11857,OverlapAdvisor: Modeling and Adapting Computation-Communication Overlap for Distributed MoE Serving
+2611.12288,ForgeSystem: An Architecture for Demand-Specific Artefact Production with AI Agents
+2611.12956,ADIndex: Layer-Adaptive Sparse Attention Indexing via Group-Level Distillation
+2611.13860,Uncovering the Memory Hierarchy of Modern NVIDIA GPUs for Accurate Simulation
+2611.16467,SS-HSDP: Efficient and Flexible Sharded Data Parallelism via Runtime-Update Decoupling
+2611.21083,Think2Listen: Evidence-Centric Learning For Agentic Audio Understanding With LALMS
+2611.21126,IGRecon4D: Dynamic-Object-Aware Feed-Forward Reconstruction of Driving Scenes
+2611.21274,SURMA: Efficient Fine-Grained Communication Offload for SuperPOD
+2611.26086,ScaleWire: An End-to-End Scale-Up Ethernet Simulation Framework for LLM Systems
+2611.26156,Towards Scale-Up Networking: Challenges and Open Questions
+2611.27047,BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight
+2611.27426,Cleave: Severing Guardrails and Auditing Spectral Coupling in Open-Weight LLMs
+2611.30191,Making Protocol Effects Explicit: LLM-to-Packet Simulation for Superpod Interconnect Exploration
+2611.30542,GC-MoE K3: Scheduling the Full MoE Sublayer for the Kimi K3 Family
+2611.31806,Where Did My Tokens Go? Verifiable Token Billing for LLM Services
+2611.33144,PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents
+2611.34224,EgoMyo: Physical Hand State Estimation from Egocentric Video and Wrist Electromyography
+2611.34978,ROSS: Dual-Plane Simulation for Efficient and Accurate LLM Serving Systems
+2611.35599,AsterMind V1: Exploring Space Intelligence
+2611.35700,RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring
+2611.35704,TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design
+2611.35782,MaLiang: Painting Playable Game Worlds from Numbers
+2611.37149,RELAY: Readout-Driven Early Stopping and Visual Relay for Multimodal Multi-Agent Reasoning
+2611.37223,PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation
+2611.37703,CoT-Factory: Synthesizing the Missing Reasoning in Agent Trajectories
+2611.37948,CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation
+2611.39387,When Is Magnetic Information Needed in Machine-Learning Interatomic Potentials?
+2611.39809,Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds
+2611.41045,AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays
+2611.41127,IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving
+2612.00096,UltraSim: Simulating Large-Scale AI Clusters at Packet Level on GPUs
+2612.00288,ULTRA: A Unified Lifted Transformer for 3D CT Vision-Language Pretraining with 2D X-rays
+2612.02987,PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching
+2612.03308,CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation
+2612.03685,Is High-Bandwidth Flash Cost-Effective? A Cross-Layer Analysis of When and Where It Pays Off in LLM Serving
+2612.04263,SparkStreamer: A unified acceleration framework for streaming audio-visual generation
+2612.04762,ScaleWeave: Unified 2D Scaling for Large Model Training in Scale-up Domains
+2612.04833,A Generalist World Model of Human Anatomy from Sparse Medical Observations
+2612.04985,"A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier"
+2612.06990,WeaveProfiler: Automated Intra-Kernel GPU Profiling for Modern AI Workloads
+2612.07364,Autoregressive-to-Block-Diffusion Transfer Needs Its Anchor
+2612.07778,What a KV-Cache Trace Must Preserve for Replay
+2612.10496,EVFGen: Enhancing E-commerce Visual Effects in Video Generation via Reinforcement Learning
+2612.10676,PD-Flow: Turning Parallel Dataflows into Kernel Holobionts for Unified Multimodal Model Training
+2612.11497,What a Collective Trace Can Establish: An audit of gradient provenance and NCCL progress on GB300 MNNVL
+2612.12494,Looped Foundation Transformer for Video Geometry
+2612.12580,Guarding Memory Validity: Learning Joint Schema and Content Maintenance for Trustworthy Self-Evolving Agents
+2612.13358,Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3
+2612.16196,BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving
+2612.16356,Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent
+2612.16465,Zero-Overhead Online Tile Planning for Expert-Parallel MoE Decoding
+2612.17172,PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent
+2612.17562,Accelerating Learned Sparse Attention via Low-bit Indexing with Grouped Execution and Refinement
+2612.18048,Benchmarking Agentic Protein Design across Model Development and Candidate Screening
+2612.18627,Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces
+2612.21869,RACE: Refresh-Anchored Cache for Diffusion Acceleration
+2612.21875,IterSim: Rethinking Training Simulation in the Agent Era
+2612.22137,GaLaDrive: An Efficient World-Action Model in Semantic Gaussian Latent Space
+2612.22735,EmuSpMM: Emulating FP64 Sparse Matrix-Matrix Multiplication on AI-Centric Accelerators
+2612.23887,Hierarchy-Guided Query Learning with Localization-Aware Selection for Open-Vocabulary Object Detection
+2612.24012,Where the Interconnect Time Goes in MoE Decode - from System-on-Wafer to Scale-Out Clusters
+2612.24603,"EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback"
+2612.26201,A Roofline Analysis of Communication in Distributed LLM Inference

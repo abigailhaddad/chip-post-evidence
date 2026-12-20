@@ -1,0 +1,10 @@
+arxiv_id,names_dropped,had_it_in,dropped_in,used_in_post,note
+2612.16465,GB200,v1,v3,yes,
+2611.30542,GB200 L20A,v1,v2,yes,
+2610.07767,GB200,v1,v2,yes,
+2609.33135,B200,v1,v2,yes,
+2608.02091,B200,v2,v3,yes,"found by the Dec 20 full re-scan (Dec 18 scan missed it): v2 had a B200 portability check; v3 (Dec 17, ""Accepted at ICLR 2027"") drops that section"
+2606.00866,B200,v1,v2,no,"rejected: B200 became B300 (a name change, not a removal); China link only via one co-author"
+2605.12374,B200,v4,v5,yes,
+2604.00368,GB200,v2,v3,yes,
+2603.28239,GB200,v3,v4,no,rejected: GB200 was an example node in v3 intro; v4 cites B200 as a spec comparison; neither says where anything ran
