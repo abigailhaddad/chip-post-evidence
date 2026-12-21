@@ -1,0 +1,20 @@
+file,url,boxed_text
+2604.00368-v2-has-GB200.png,https://arxiv.org/html/2604.00368v2,NVIDIA GB200 NVL72 remote DRAM access
+2604.00368-v3-rewritten.png,https://arxiv.org/html/2604.00368v3,remote DRAM access via multi-node NVLink
+2604.00368-version-history.png,https://arxiv.org/abs/2604.00368,[v2] | [v3]
+2605.12374-v4-has-B200.png,https://arxiv.org/html/2605.12374v4,trained on 32 NVIDIA B200 GPUs
+2605.12374-v5-rewritten.png,https://arxiv.org/html/2605.12374v5,trained on 32 GPUs for 3 hours
+2605.12374-version-history.png,https://arxiv.org/abs/2605.12374,[v4] | [v5]
+2608.02091-v2-has-B200.png,https://arxiv.org/html/2608.02091v2,On a single Blackwell B200 running our exact training code
+2608.02091-version-history.png,https://arxiv.org/abs/2608.02091,[v2] | [v3]
+2609.33135-v1-has-B200.png,https://arxiv.org/html/2609.33135v1,On an NVIDIA B200 and across
+2609.33135-v2-rewritten.png,https://arxiv.org/html/2609.33135v2,On an NVIDIA SM100 GPU and across
+2609.33135-version-history.png,https://arxiv.org/abs/2609.33135,[v1] | [v2]
+2610.07767-v1-has-GB200.png,https://arxiv.org/html/2610.07767v1,on 4 GB200 GPUs
+2610.07767-v2-rewritten.png,https://arxiv.org/html/2610.07767v2,measured using only the rollout engine (SGLang).
+2610.07767-version-history.png,https://arxiv.org/abs/2610.07767,[v1] | [v2]
+2611.30542-v1-has-GB200.png,https://arxiv.org/html/2611.30542v1,over 24 GB200 configurations
+2611.30542-version-history.png,https://arxiv.org/abs/2611.30542,[v1] | [v2]
+2612.16465-v1-has-GB200.png,https://arxiv.org/html/2612.16465v1,Across 8–32 GB200 GPUs
+2612.16465-v3-rewritten.png,https://arxiv.org/html/2612.16465v3,Across 8–32 GPUs on DeepSeek-V4.1-Flash
+2612.16465-version-history.png,https://arxiv.org/abs/2612.16465,[v1] | [v3]

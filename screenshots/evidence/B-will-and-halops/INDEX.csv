@@ -1,0 +1,6 @@
+file,url,boxed_text
+halops-pr55-17295-lines.png,https://github.com/PaddlePaddle/HALOps/pull/55,"+17,295 | merged"
+halops-pr57-revert.png,https://github.com/PaddlePaddle/HALOps/pull/57,Revert | merged
+will-report1-six-models-four-labs.png,https://unemploymentlabs.com/checkpoint-forensics,Six models from four Chinese labs read as Blackwell-trained
+will-report2-15-of-86-repos.png,https://unemploymentlabs.com/checkpoint-forensics-2,"On December 11, 15 of the 86 GitHub repositories we were tracking returned HTTP 404"
+will-report2-201-profiler-files.png,https://unemploymentlabs.com/checkpoint-forensics-2,reproduced those records across all 201 profiler files
