@@ -1,0 +1,44 @@
+[
+ {
+  "group": "B-will-and-halops",
+  "name": "will-report1-six-models-four-labs",
+  "url": "https://unemploymentlabs.com/checkpoint-forensics",
+  "texts": [
+   "Six models from four Chinese labs read as Blackwell-trained"
+  ]
+ },
+ {
+  "group": "B-will-and-halops",
+  "name": "will-report2-201-profiler-files",
+  "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
+  "texts": [
+   "reproduced those records across all 201 profiler files"
+  ]
+ },
+ {
+  "group": "B-will-and-halops",
+  "name": "will-report2-15-of-86-repos",
+  "url": "https://unemploymentlabs.com/checkpoint-forensics-2",
+  "texts": [
+   "On December 11, 15 of the 86 GitHub repositories we were tracking returned HTTP 404"
+  ]
+ },
+ {
+  "group": "B-will-and-halops",
+  "name": "halops-pr55-17295-lines",
+  "url": "https://github.com/PaddlePaddle/HALOps/pull/55",
+  "texts": [
+   "+17,295",
+   "merged"
+  ]
+ },
+ {
+  "group": "B-will-and-halops",
+  "name": "halops-pr57-revert",
+  "url": "https://github.com/PaddlePaddle/HALOps/pull/57",
+  "texts": [
+   "Revert",
+   "merged"
+  ]
+ }
+]

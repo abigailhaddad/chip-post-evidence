@@ -1,0 +1,161 @@
+[
+ {
+  "group": "P2-seven-papers",
+  "name": "2612.16465-v1-has-GB200",
+  "url": "https://arxiv.org/html/2612.16465v1",
+  "texts": [
+   "Across 8\u201332 GB200 GPUs"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2612.16465-v3-rewritten",
+  "url": "https://arxiv.org/html/2612.16465v3",
+  "texts": [
+   "Across 8\u201332 GPUs on DeepSeek-V4.1-Flash"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2612.16465-version-history",
+  "url": "https://arxiv.org/abs/2612.16465",
+  "texts": [
+   "[v1]",
+   "[v3]"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2611.30542-v1-has-GB200",
+  "url": "https://arxiv.org/html/2611.30542v1",
+  "texts": [
+   "over 24 GB200 configurations"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2611.30542-version-history",
+  "url": "https://arxiv.org/abs/2611.30542",
+  "texts": [
+   "[v1]",
+   "[v2]"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2610.07767-v1-has-GB200",
+  "url": "https://arxiv.org/html/2610.07767v1",
+  "texts": [
+   "on 4 GB200 GPUs"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2610.07767-v2-rewritten",
+  "url": "https://arxiv.org/html/2610.07767v2",
+  "texts": [
+   "measured using only the rollout engine (SGLang)."
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2610.07767-version-history",
+  "url": "https://arxiv.org/abs/2610.07767",
+  "texts": [
+   "[v1]",
+   "[v2]"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2609.33135-v1-has-B200",
+  "url": "https://arxiv.org/html/2609.33135v1",
+  "texts": [
+   "On an NVIDIA B200 and across"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2609.33135-v2-rewritten",
+  "url": "https://arxiv.org/html/2609.33135v2",
+  "texts": [
+   "On an NVIDIA SM100 GPU and across"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2609.33135-version-history",
+  "url": "https://arxiv.org/abs/2609.33135",
+  "texts": [
+   "[v1]",
+   "[v2]"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2608.02091-v2-has-B200",
+  "url": "https://arxiv.org/html/2608.02091v2",
+  "texts": [
+   "On a single Blackwell B200 running our exact training code"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2608.02091-version-history",
+  "url": "https://arxiv.org/abs/2608.02091",
+  "texts": [
+   "[v2]",
+   "[v3]"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2605.12374-v4-has-B200",
+  "url": "https://arxiv.org/html/2605.12374v4",
+  "texts": [
+   "trained on 32 NVIDIA B200 GPUs"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2605.12374-v5-rewritten",
+  "url": "https://arxiv.org/html/2605.12374v5",
+  "texts": [
+   "trained on 32 GPUs for 3 hours"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2605.12374-version-history",
+  "url": "https://arxiv.org/abs/2605.12374",
+  "texts": [
+   "[v4]",
+   "[v5]"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2604.00368-v2-has-GB200",
+  "url": "https://arxiv.org/html/2604.00368v2",
+  "texts": [
+   "NVIDIA GB200 NVL72 remote DRAM access"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2604.00368-v3-rewritten",
+  "url": "https://arxiv.org/html/2604.00368v3",
+  "texts": [
+   "remote DRAM access via multi-node NVLink"
+  ]
+ },
+ {
+  "group": "P2-seven-papers",
+  "name": "2604.00368-version-history",
+  "url": "https://arxiv.org/abs/2604.00368",
+  "texts": [
+   "[v2]",
+   "[v3]"
+  ]
+ }
+]

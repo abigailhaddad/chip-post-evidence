@@ -48,8 +48,8 @@ file,url,editor,edited_utc,names_removed_on_page,names_removed_per_api,captured_
 47-BoyueZ-TensorRT-LLM-pr24013-body.png,https://github.com/NVIDIA/TensorRT-LLM/pull/24013,BoyueZ,2026-12-17T05:47:28Z,B200 1; B300 1; GB300 -2,B200 1; B300 1; GB300 -2,yes
 48-JoeLee314-sglang-pr26766-body.png,https://github.com/sgl-project/sglang/pull/26766,JoeLee314,2026-12-17T06:15:48Z,B200 2; B300 2,B200 2; B300 2,yes
 49-JoeLee314-sglang-pr25380-body.png,https://github.com/sgl-project/sglang/pull/25380,JoeLee314,2026-12-17T06:18:17Z,B200 1,B200 1,yes
-50-xinhe-nv-TensorRT-LLM-pr24206-body.png,https://github.com/NVIDIA/TensorRT-LLM/pull/24206,xinhe,2026-12-17T09:15:44Z,B300 1,B300 1,yes
-51-guzeng-eng-sglang-pr56006-body.png,https://github.com/sgl-project/sglang/pull/56006,guzeng,2026-12-17T10:35:03Z,B200 2,B200 2,yes
+50-xinhe-nv-TensorRT-LLM-pr24206-body.png,https://github.com/NVIDIA/TensorRT-LLM/pull/24206,xinhe-nv,2026-12-17T09:15:44Z,B300 1,B300 1,yes
+51-guzeng-eng-sglang-pr56006-body.png,https://github.com/sgl-project/sglang/pull/56006,guzeng-eng,2026-12-17T10:35:03Z,B200 2,B200 2,yes
 52-zheyang0825-cuLA-pr109-body.png,https://github.com/inclusionAI/cuLA/pull/109,zheyang0825,2026-12-17T10:52:35Z,L20X 2,L20X 2,yes
 53-zheyang0825-cuLA-pr122-body.png,https://github.com/inclusionAI/cuLA/pull/122,zheyang0825,2026-12-17T10:52:38Z,L20X 1,L20X 1,yes
 54-zheyang0825-cuLA-pr134-body.png,https://github.com/inclusionAI/cuLA/pull/134,zheyang0825,2026-12-17T10:52:40Z,L20X 2,L20X 2,yes
@@ -59,12 +59,12 @@ file,url,editor,edited_utc,names_removed_on_page,names_removed_per_api,captured_
 58-tongke6-cudnn-frontend-pr1738-body.png,https://github.com/NVIDIA/cudnn-frontend/pull/1738,tongke6,2026-12-17T11:23:13Z,B300 -1; L20D 1,B300 -1; L20D 1,yes
 59-tongke6-cudnn-frontend-pr1717-body.png,https://github.com/NVIDIA/cudnn-frontend/pull/1717,tongke6,2026-12-17T11:23:17Z,B300 -1; L20D 1,B300 -1; L20D 1,yes
 60-tongke6-cudnn-frontend-issue3085-body.png,https://github.com/NVIDIA/cudnn-frontend/issues/3085,tongke6,2026-12-17T11:35:21Z,L20X 1,L20X 1,yes
-61-yechank-nvidia-TensorRT-LLM-pr23505-body.png,https://github.com/NVIDIA/TensorRT-LLM/pull/23505,yechank,2026-12-17T12:43:49Z,GB200 1,GB200 1,yes
+61-yechank-nvidia-TensorRT-LLM-pr23505-body.png,https://github.com/NVIDIA/TensorRT-LLM/pull/23505,yechank-nvidia,2026-12-17T12:43:49Z,GB200 1,GB200 1,yes
 62-xuebwang-sglang-pr59100-body.png,https://github.com/sgl-project/sglang/pull/59100,xuebwang,2026-12-17T12:58:42Z,H20G 1,H20G 1,yes
 63-aoshen02-vllm-pr74617-body.png,https://github.com/vllm-project/vllm/pull/74617,aoshen02,2026-12-17T14:48:51Z,GB200 1,GB200 1,yes
 64-aoshen02-vllm-pr74622-body.png,https://github.com/vllm-project/vllm/pull/74622,aoshen02,2026-12-17T15:09:19Z,GB200 1,GB200 1,yes
 65-WeiHaocheng-TensorRT-LLM-pr24192-body.png,https://github.com/NVIDIA/TensorRT-LLM/pull/24192,WeiHaocheng,2026-12-17T15:22:47Z,B300 1,B300 1,yes
-66-hai-meh-cs-vllm-pr71679-body.png,https://github.com/vllm-project/vllm/pull/71679,hai,2026-12-17T18:40:04Z,B200 3,B200 3,yes
+66-hai-meh-cs-vllm-pr71679-body.png,https://github.com/vllm-project/vllm/pull/71679,hai-meh-cs,2026-12-17T18:40:04Z,B200 3,B200 3,yes
 67-caihuali95-sglang-pr57768-body.png,https://github.com/sgl-project/sglang/pull/57768,caihuali95,2026-12-17T20:02:21Z,B200 1,B200 1,yes
 68-undergg-vllm-pr75364-body.png,https://github.com/vllm-project/vllm/pull/75364,undergg,2026-12-17T21:23:35Z,B200 1,B200 1,yes
 69-caihuali95-sglang-pr57769-body.png,https://github.com/sgl-project/sglang/pull/57769,caihuali95,2026-12-17T21:38:07Z,B200 1,B200 1,yes
